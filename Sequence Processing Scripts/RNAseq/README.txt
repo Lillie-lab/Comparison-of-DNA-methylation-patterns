@@ -1,1 +1,6 @@
-
+Script Order
+01_MultiQC_immune23.sh
+02_Trimmomatic_RNA.sh
+03_star_generate_indices.sh
+04_star_mapping.sh
+Immune24_conda_count.sh
