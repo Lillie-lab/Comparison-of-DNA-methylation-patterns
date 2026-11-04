@@ -1,0 +1,82 @@
+﻿Sample_Name,exp_ID,INJECTION,SEX,UID
+Sample_XD-3970-Sample-A1  ,M21,I,M,467
+Sample_XD-3970-Sample-A2  ,F10,C,F,444
+Sample_XD-3970-Sample-A3  ,M5,C,M,410
+Sample_XD-3970-Sample-A4  ,F11,I,F,445
+Sample_XD-3970-Sample-A5  ,M24,C,M,470
+Sample_XD-3970-Sample-A6  ,M17,C,M,468
+Sample_XD-3970-Sample-B1  ,M19,I,M,465
+Sample_XD-3970-Sample-B2  ,F25,I,F,454
+Sample_XD-3970-Sample-B3  ,M9,I,M,392
+Sample_XD-3970-Sample-B4  ,F14,I,F,228
+Sample_XD-3970-Sample-B5  ,F16,C,F,449
+Sample_XD-3970-Sample-C1  ,F31,I,F,352
+Sample_XD-3970-Sample-C2  ,M15,I,M,463
+Sample_XD-3970-Sample-C3  ,M26,C,M,478
+Sample_XD-3970-Sample-C4  ,M10,C,M,446
+Sample_XD-3970-Sample-C5  ,M16,C,M,464
+Sample_XD-3970-Sample-C6  ,F19,I,F,428
+Sample_XD-3970-Sample-D2  ,F22,I,F,451
+Sample_XD-3970-Sample-D3  ,F18,I,F,450
+Sample_XD-3970-Sample-D4  ,F9,C,F,441
+Sample_XD-3970-Sample-D5  ,M3,I,M,419
+Sample_XD-3970-Sample-D6  ,F24,I,F,453
+Sample_XD-3970-Sample-E1  ,M7,I,M,443
+Sample_XD-3970-Sample-E2  ,F30,I,F,461
+Sample_XD-3970-Sample-E3  ,F29,I,F,458
+Sample_XD-3970-Sample-E4  ,F20,C,F,459
+Sample_XD-3970-Sample-E5  ,M8,I,M,412
+Sample_XD-3970-Sample-F1  ,M6,C,M,442
+Sample_XD-3970-Sample-F2  ,M11,I,M,447
+Sample_XD-3970-Sample-F3  ,F4,C,F,437
+Sample_XD-3970-Sample-F4  ,F12,C,F,459
+Sample_XD-3970-Sample-F5  ,M2,C,M,32
+Sample_XD-3970-Sample-F6  ,F26,C,F,455
+Sample_XD-3970-Sample-G1,M18,I,M,383
+Sample_XD-3970-Sample-G2,F28,C,F,457
+Sample_XD-3970-Sample-G3,M23,I,M,469
+Sample_XD-3970-Sample-G4,F2,C,F,432
+Sample_XD-3970-Sample-G5,M1,C,M,433
+Sample_XD-3970-Sample-G6,F13,C,F,448
+Sample_XD-3970-Sample-H1,F5,I,F,435
+Sample_XD-3970-Sample-H2,M14,I,M,462
+Sample_XD-3970-Sample-H3,M4,I,M,438
+Sample_XD-3970-Sample-H4,M22,C,M,402
+Sample_XD-3970-Sample-H5,M13,C,M,184
+Sample_YH-4392-Sample-A1,F33,C,F,480
+Sample_YH-4392-Sample-B1,F34,I,F,436
+Sample_YH-4392-Sample-C1,F35,I,F,487
+Sample_YH-4392-Sample-D1,F36,I,F,489
+Sample_YH-4392-Sample-E1,F37,C,F,490
+Sample_YH-4392-Sample-F1,F38,C,F,435
+Sample_YH-4392-Sample-G1,F39,I,F,493
+Sample_YH-4392-Sample-H1,F40,I,F,494
+Sample_YH-4392-Sample-A2,F41,I,F,495
+Sample_YH-4392-Sample-B2,F42,I,F,496
+Sample_YH-4392-Sample-C2,F44,I,F,498
+Sample_YH-4392-Sample-D2,F45,I,F,499
+Sample_YH-4392-Sample-E2,F48,C,F,502
+Sample_YH-4392-Sample-F2,F49,I,F,503
+Sample_YH-4392-Sample-G2,F51,I,F,406
+Sample_YH-4392-Sample-H2,F52,I,F,504
+Sample_YH-4392-Sample-A3,F54,C,F,506
+Sample_YH-4392-Sample-B3,F56,C,F,508
+Sample_YH-4392-Sample-C3,F57,C,F,385
+Sample_YH-4392-Sample-D3,F59,I,F,476
+Sample_YH-4392-Sample-E3,F60,C,F,510
+Sample_YH-4392-Sample-F3,F62,C,F,512
+Sample_YH-4392-Sample-G3,F64,C,F,514
+Sample_YH-4392-Sample-H3,M30,C,M,374
+Sample_YH-4392-Sample-A4,M31,C,M,515
+Sample_YH-4392-Sample-B4,M32,I,M,479
+Sample_YH-4392-Sample-D4,M34,C,M,462
+Sample_YH-4392-Sample-E4,M36,I,M,482
+Sample_YH-4392-Sample-F4,M37,C,M,399
+Sample_YH-4392-Sample-G4,M38,I,M,483
+Sample_YH-4392-Sample-H4,M39,C,M,477
+Sample_YH-4392-Sample-A5,M40,C,M,484
+Sample_YH-4392-Sample-B5,M41,C,M,465
+Sample_YH-4392-Sample-C5,M42,I,M,408
+Sample_YH-4392-Sample-D5,M43,I,M,438
+Sample_YH-4392-Sample-E5,M44,I,M,485
+Sample_YH-4392-Sample-G5,M46,C,M,486
