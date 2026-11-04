@@ -1,0 +1,8 @@
+NOTE:Run Comparison-of-DNA-methylation-patterns/Sequence Processing Scripts/WGBS/01_Bismark_genome_prep.sh before 03_bismark_alignment_loop.sh
+Script order
+01_trim_galore_script.sh
+02_multiQC_RRBS.sh
+03_bismark_aligment_loop.sh
+05_bismark_methylation_extraction_loop.sh
+06_bismark_report.sh
+07_bismark_summary.sh
