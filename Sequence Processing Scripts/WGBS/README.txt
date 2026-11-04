@@ -1,1 +1,7 @@
-
+Script Order
+trim_galore_script
+01_Bismark_genome_prep.sh
+02_bismark_alignment_XXXsampXXX.sh
+03_bismark_deduplicate_XXXsampXXX.sh
+04_bismark_methylation_extraction_XXXsampXXX.sh
+05_bismark_report_and_summary.sh
